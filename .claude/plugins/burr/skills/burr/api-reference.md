@@ -327,20 +327,6 @@ from burr.core import expr
 ("counter", "done", default)
 ```
 
-### Multi-source/target Transitions
-
-Transition from multiple sources to multiple targets:
-
-```python
-# Multiple sources to one target
-(["action1", "action2"], "action3")
-
-# One source to multiple targets (conditional branching - only one executes)
-("start", ["parallel1", "parallel2"])
-
-# For actual parallelism, use MapActions/MapStates/MapActionsAndStates
-```
-
 ## Application
 
 The built application instance provides methods to execute and inspect the state machine.
